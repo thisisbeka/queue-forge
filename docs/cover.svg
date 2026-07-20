@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Queue Forge</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#efe6ff" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#9255e6" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#392a58" letter-spacing="3">MODELING  /  FIFO</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#392a58" letter-spacing="-2">Queue Forge</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#392a58" letter-spacing="2">PYTHON</text>
+<g transform="translate(752 0)"><path d="M147 130H176Q196 130 196 58H284" fill="none" stroke="#392a58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/><rect x="283" y="34" width="96" height="48" rx="12" fill="#392a58" opacity="0.15"/><rect x="292" y="43" width="56" height="30" rx="6" fill="#9255e6" opacity="1"/><path d="M147 130H176Q196 130 196 130H284" fill="none" stroke="#392a58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/><rect x="283" y="106" width="96" height="48" rx="12" fill="#392a58" opacity="0.15"/><rect x="292" y="115" width="77" height="30" rx="6" fill="#9255e6" opacity="1"/><path d="M147 130H176Q196 130 196 202H284" fill="none" stroke="#392a58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/><rect x="283" y="178" width="96" height="48" rx="12" fill="#392a58" opacity="0.15"/><rect x="292" y="187" width="35" height="30" rx="6" fill="#9255e6" opacity="1"/><circle cx="46" cy="130" r="13" fill="#9255e6" opacity="1"/><circle cx="80" cy="130" r="13" fill="#9255e6" opacity="1"/><circle cx="114" cy="130" r="13" fill="#9255e6" opacity="1"/><circle cx="148" cy="130" r="13" fill="#392a58" opacity="1"/></g>
+</g></svg>
